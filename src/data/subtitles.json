@@ -1,49 +1,237 @@
 [
-  { "word": "Kenapa", "start": 0.10, "end": 0.40 },
-  { "word": "desain", "start": 0.42, "end": 0.74 },
-  { "word": "yang", "start": 0.76, "end": 0.92 },
-  { "word": "mahal", "start": 0.94, "end": 1.28 },
-  { "word": "kelihatan", "start": 1.30, "end": 1.74 },
-  { "word": "tenang?", "start": 1.76, "end": 2.22 },
-  { "word": "Bukan", "start": 2.46, "end": 2.76 },
-  { "word": "karena", "start": 2.78, "end": 3.10 },
-  { "word": "elemennya", "start": 3.12, "end": 3.62 },
-  { "word": "banyak.", "start": 3.64, "end": 4.08 },
-  { "word": "Rahasianya", "start": 4.34, "end": 4.86 },
-  { "word": "cuma", "start": 4.88, "end": 5.14 },
-  { "word": "dua:", "start": 5.16, "end": 5.54 },
-  { "word": "hierarki", "start": 5.72, "end": 6.18 },
-  { "word": "tipografi", "start": 6.20, "end": 6.72 },
-  { "word": "yang", "start": 6.74, "end": 6.90 },
-  { "word": "tegas,", "start": 6.92, "end": 7.36 },
-  { "word": "dan", "start": 7.52, "end": 7.70 },
-  { "word": "whitespace", "start": 7.72, "end": 8.26 },
-  { "word": "yang", "start": 8.28, "end": 8.44 },
-  { "word": "lega.", "start": 8.46, "end": 8.88 },
-  { "word": "Tanpa", "start": 9.16, "end": 9.48 },
-  { "word": "hierarki,", "start": 9.50, "end": 10.00 },
-  { "word": "semua", "start": 10.14, "end": 10.44 },
-  { "word": "teks", "start": 10.46, "end": 10.76 },
-  { "word": "rebutan", "start": 10.78, "end": 11.20 },
-  { "word": "perhatian.", "start": 11.22, "end": 11.78 },
-  { "word": "Begitu", "start": 12.02, "end": 12.36 },
-  { "word": "ukuran,", "start": 12.38, "end": 12.80 },
-  { "word": "bobot,", "start": 12.88, "end": 13.24 },
-  { "word": "dan", "start": 13.28, "end": 13.44 },
-  { "word": "ruang", "start": 13.46, "end": 13.76 },
-  { "word": "kosongnya", "start": 13.78, "end": 14.28 },
-  { "word": "diatur,", "start": 14.30, "end": 14.74 },
-  { "word": "mata", "start": 14.88, "end": 15.14 },
-  { "word": "langsung", "start": 15.16, "end": 15.54 },
-  { "word": "tahu", "start": 15.56, "end": 15.80 },
-  { "word": "harus", "start": 15.82, "end": 16.08 },
-  { "word": "lihat", "start": 16.10, "end": 16.36 },
-  { "word": "ke", "start": 16.38, "end": 16.50 },
-  { "word": "mana.", "start": 16.52, "end": 16.88 },
-  { "word": "Whitespace", "start": 17.12, "end": 17.64 },
-  { "word": "itu", "start": 17.66, "end": 17.84 },
-  { "word": "bukan", "start": 17.86, "end": 18.14 },
-  { "word": "sisa,", "start": 18.16, "end": 18.50 },
-  { "word": "tapi", "start": 18.60, "end": 18.84 },
-  { "word": "kemewahan.", "start": 18.86, "end": 19.44 }
+  {
+    "word": "Kenapa",
+    "start": 0,
+    "end": 0.395
+  },
+  {
+    "word": "desain",
+    "start": 0.453,
+    "end": 0.778
+  },
+  {
+    "word": "yang",
+    "start": 0.836,
+    "end": 0.94
+  },
+  {
+    "word": "mahal",
+    "start": 0.998,
+    "end": 1.289
+  },
+  {
+    "word": "kelihatan",
+    "start": 1.37,
+    "end": 1.765
+  },
+  {
+    "word": "tenang?",
+    "start": 1.811,
+    "end": 2.334
+  },
+  {
+    "word": "Bukan",
+    "start": 2.659,
+    "end": 2.961
+  },
+  {
+    "word": "karena",
+    "start": 3.007,
+    "end": 3.251
+  },
+  {
+    "word": "elemennya",
+    "start": 3.309,
+    "end": 3.704
+  },
+  {
+    "word": "banyak.",
+    "start": 3.75,
+    "end": 4.342
+  },
+  {
+    "word": "Rahasianya",
+    "start": 4.667,
+    "end": 5.236
+  },
+  {
+    "word": "cuma",
+    "start": 5.283,
+    "end": 5.48
+  },
+  {
+    "word": "dua:",
+    "start": 5.526,
+    "end": 6.049
+  },
+  {
+    "word": "hierarki",
+    "start": 6.223,
+    "end": 6.757
+  },
+  {
+    "word": "tipografi",
+    "start": 6.803,
+    "end": 7.372
+  },
+  {
+    "word": "yang",
+    "start": 7.396,
+    "end": 7.512
+  },
+  {
+    "word": "tegas,",
+    "start": 7.57,
+    "end": 8.127
+  },
+  {
+    "word": "dan",
+    "start": 8.301,
+    "end": 8.452
+  },
+  {
+    "word": "whitespace",
+    "start": 8.545,
+    "end": 9.091
+  },
+  {
+    "word": "yang",
+    "start": 9.114,
+    "end": 9.23
+  },
+  {
+    "word": "lega.",
+    "start": 9.276,
+    "end": 9.857
+  },
+  {
+    "word": "Tanpa",
+    "start": 10.182,
+    "end": 10.519
+  },
+  {
+    "word": "hierarki,",
+    "start": 10.577,
+    "end": 11.169
+  },
+  {
+    "word": "semua",
+    "start": 11.285,
+    "end": 11.587
+  },
+  {
+    "word": "teks",
+    "start": 11.645,
+    "end": 11.877
+  },
+  {
+    "word": "rebutan",
+    "start": 11.923,
+    "end": 12.318
+  },
+  {
+    "word": "perhatian.",
+    "start": 12.376,
+    "end": 13.142
+  },
+  {
+    "word": "Begitu",
+    "start": 13.526,
+    "end": 13.874
+  },
+  {
+    "word": "ukuran,",
+    "start": 13.932,
+    "end": 14.501
+  },
+  {
+    "word": "bobot,",
+    "start": 14.571,
+    "end": 15.081
+  },
+  {
+    "word": "dan",
+    "start": 15.197,
+    "end": 15.359
+  },
+  {
+    "word": "ruang",
+    "start": 15.429,
+    "end": 15.65
+  },
+  {
+    "word": "kosongnya",
+    "start": 15.696,
+    "end": 16.114
+  },
+  {
+    "word": "diatur,",
+    "start": 16.161,
+    "end": 16.741
+  },
+  {
+    "word": "mata",
+    "start": 16.915,
+    "end": 17.205
+  },
+  {
+    "word": "langsung",
+    "start": 17.252,
+    "end": 17.6
+  },
+  {
+    "word": "tahu",
+    "start": 17.647,
+    "end": 17.902
+  },
+  {
+    "word": "harus",
+    "start": 17.983,
+    "end": 18.204
+  },
+  {
+    "word": "lihat",
+    "start": 18.274,
+    "end": 18.471
+  },
+  {
+    "word": "ke",
+    "start": 18.517,
+    "end": 18.587
+  },
+  {
+    "word": "mana.",
+    "start": 18.634,
+    "end": 19.086
+  },
+  {
+    "word": "Whitespace",
+    "start": 19.527,
+    "end": 20.108
+  },
+  {
+    "word": "itu",
+    "start": 20.143,
+    "end": 20.305
+  },
+  {
+    "word": "bukan",
+    "start": 20.352,
+    "end": 20.584
+  },
+  {
+    "word": "sisa,",
+    "start": 20.642,
+    "end": 21.153
+  },
+  {
+    "word": "tapi",
+    "start": 21.246,
+    "end": 21.49
+  },
+  {
+    "word": "kemewahan.",
+    "start": 21.536,
+    "end": 22.476
+  }
 ]
