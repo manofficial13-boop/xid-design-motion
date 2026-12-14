@@ -1,0 +1,250 @@
+{
+  "name": "xid-design-sfx-pack",
+  "generatedAt": "2026-12-06T21:25:03+07:00",
+  "fps": 60,
+  "format": {
+    "container": "wav",
+    "codec": "pcm_s16le",
+    "sampleRate": 48000,
+    "bitDepth": 16,
+    "channels": 2
+  },
+  "summary": {
+    "totalAudioFiles": 10
+  },
+  "removed": [
+    {
+      "sourceFile": "Clicks/Click_2.wav",
+      "reason": "exact-audio-duplicate",
+      "duplicateOf": "camera-shutters/camera-shutter.wav"
+    },
+    {
+      "sourceFile": "Ui Sound Effects/project 1.xml",
+      "reason": "non-audio-file"
+    },
+    {
+      "sourceFile": "Whooshes/Smooth Like A Butter Whoosh.wav",
+      "reason": "exact-audio-duplicate",
+      "duplicateOf": "whooshes/slow-and-smooth-whoosh.wav"
+    }
+  ],
+  "categories": {
+    "_long-compilations": [
+      "_long-compilations/cinematic-long-whoosh.wav",
+      "_long-compilations/mouse-click-198485.wav",
+      "_long-compilations/ui-all-in-one.wav",
+      "_long-compilations/ui-typing-long.wav"
+    ],
+    "camera-shutters": [
+      "camera-shutters/camera-shutter.wav",
+      "camera-shutters/little-bit-hard-camera-shutter.wav",
+      "camera-shutters/smooth-camera-shutter.wav"
+    ],
+    "clicks": [
+      "clicks/cinematic-click.wav",
+      "clicks/click-1.wav",
+      "clicks/click-2.wav",
+      "clicks/high-click.wav"
+    ],
+    "data-collect": [
+      "data-collect/cinematic-data.wav",
+      "data-collect/cinematic-data-collect-2.wav",
+      "data-collect/data-collect-1.wav",
+      "data-collect/data-collect-2.wav",
+      "data-collect/ma-tuttkile-stopwatch-3.wav"
+    ],
+    "gear": [
+      "gear/fast-gear.wav",
+      "gear/fast-gear-2.wav",
+      "gear/long-speed-gear.wav",
+      "gear/middle-gear.wav",
+      "gear/smooth-and-premium-gear.wav",
+      "gear/soft-gear-1.wav",
+      "gear/soft-gear-2.wav"
+    ],
+    "money": [
+      "money/cinematic-money-1.wav",
+      "money/cinematic-money-2.wav",
+      "money/high-volume-money.wav",
+      "money/medium-volume-money.wav"
+    ],
+    "pop": [
+      "pop/media-pop.wav",
+      "pop/normal-pop.wav",
+      "pop/premium-and-smooth-pop.wav",
+      "pop/slow-and-smooth-pop.wav",
+      "pop/smooth-pop.wav",
+      "pop/sweet-ui-open.wav"
+    ],
+    "risers": [
+      "risers/premium-riser.wav",
+      "risers/riser.wav",
+      "risers/riser-2.wav",
+      "risers/rjd-riser.wav",
+      "risers/smooth-riser.wav"
+    ],
+    "ui-sound-effects": [
+      "ui-sound-effects/type-and-delete-v4-2.wav",
+      "ui-sound-effects/ui.wav",
+      "ui-sound-effects/ui-backspace.wav",
+      "ui-sound-effects/ui-beatbox-click-01.wav",
+      "ui-sound-effects/ui-button.wav",
+      "ui-sound-effects/ui-click.wav",
+      "ui-sound-effects/ui-click-digital-01.wav",
+      "ui-sound-effects/ui-click-digital-03.wav",
+      "ui-sound-effects/ui-click-digital-04.wav",
+      "ui-sound-effects/ui-digital-click.wav",
+      "ui-sound-effects/ui-enter.wav",
+      "ui-sound-effects/ui-glitch-click.wav",
+      "ui-sound-effects/ui-glitch-flicker-text-2.wav",
+      "ui-sound-effects/ui-granular-button-select.wav",
+      "ui-sound-effects/ui-granular-button-select-9.wav",
+      "ui-sound-effects/ui-open.wav",
+      "ui-sound-effects/ui-premium-open.wav",
+      "ui-sound-effects/ui-stretch.wav",
+      "ui-sound-effects/ui-typing.wav"
+    ],
+    "whooshes": [
+      "whooshes/cinematic-fast-normal-whoosh.wav",
+      "whooshes/cinematic-fast-whoosh.wav",
+      "whooshes/cinematic-low-whoosh.wav",
+      "whooshes/cinematic-low-whoosh-short.wav",
+      "whooshes/cinematic-medium-whoosh.wav",
+      "whooshes/data-whoosh.wav",
+      "whooshes/epic-fast-whoosh-345469.wav",
+      "whooshes/fast-whoosh.wav",
+      "whooshes/fast-whoosh-short.wav",
+      "whooshes/high-and-fast-whoosh-1.wav",
+      "whooshes/high-and-fast-whoosh-2.wav",
+      "whooshes/long-whoosh.wav",
+      "whooshes/simple-whoosh.wav",
+      "whooshes/simple-whoosh-2.wav",
+      "whooshes/slow-and-smooth-whoosh.wav",
+      "whooshes/smooth-and-fast-whoosh.wav",
+      "whooshes/whoosh-deep-light-2.wav",
+      "whooshes/whoosh-deep-short.wav"
+    ]
+  },
+  "files": [
+    {
+      "id": "camera-shutters__smooth-camera-shutter",
+      "name": "smooth-camera-shutter",
+      "category": "camera-shutters",
+      "path": "camera-shutters/smooth-camera-shutter.wav",
+      "durationSeconds": 0.627,
+      "durationFrames60fps": 38,
+      "exactFrames60fps": 37.62,
+      "sizeBytes": 120466,
+      "isLongCompilation": false,
+      "sourceFile": "Camera Shutters/Smooth Cammera Shutter.wav"
+    },
+    {
+      "id": "clicks__cinematic-click",
+      "name": "cinematic-click",
+      "category": "clicks",
+      "path": "clicks/cinematic-click.wav",
+      "durationSeconds": 0.0938,
+      "durationFrames60fps": 6,
+      "exactFrames60fps": 5.63,
+      "sizeBytes": 18082,
+      "isLongCompilation": false,
+      "sourceFile": "Clicks/Cinematic Click.wav"
+    },
+    {
+      "id": "gear__soft-gear-1",
+      "name": "soft-gear-1",
+      "category": "gear",
+      "path": "gear/soft-gear-1.wav",
+      "durationSeconds": 0.738,
+      "durationFrames60fps": 45,
+      "exactFrames60fps": 44.28,
+      "sizeBytes": 141774,
+      "isLongCompilation": false,
+      "sourceFile": "Gear/Soft Gear 1.wav"
+    },
+    {
+      "id": "pop__smooth-pop",
+      "name": "smooth-pop",
+      "category": "pop",
+      "path": "pop/smooth-pop.wav",
+      "durationSeconds": 0.5,
+      "durationFrames60fps": 30,
+      "exactFrames60fps": 30,
+      "sizeBytes": 96078,
+      "isLongCompilation": false,
+      "sourceFile": "Pop/Smooth Pop.wav"
+    },
+    {
+      "id": "ui-sound-effects__type-and-delete-v4-2",
+      "name": "type-and-delete-v4-2",
+      "category": "ui-sound-effects",
+      "path": "ui-sound-effects/type-and-delete-v4-2.wav",
+      "durationSeconds": 0.1167,
+      "durationFrames60fps": 8,
+      "exactFrames60fps": 7,
+      "sizeBytes": 22478,
+      "isLongCompilation": false,
+      "sourceFile": "Ui Sound Effects/v4) type & delete (2).wav"
+    },
+    {
+      "id": "ui-sound-effects__ui-click-digital-03",
+      "name": "ui-click-digital-03",
+      "category": "ui-sound-effects",
+      "path": "ui-sound-effects/ui-click-digital-03.wav",
+      "durationSeconds": 0.216,
+      "durationFrames60fps": 13,
+      "exactFrames60fps": 12.96,
+      "sizeBytes": 41546,
+      "isLongCompilation": false,
+      "sourceFile": "Ui Sound Effects/Ui Click Digital 03.wav"
+    },
+    {
+      "id": "ui-sound-effects__ui-click-digital-04",
+      "name": "ui-click-digital-04",
+      "category": "ui-sound-effects",
+      "path": "ui-sound-effects/ui-click-digital-04.wav",
+      "durationSeconds": 0.1694,
+      "durationFrames60fps": 11,
+      "exactFrames60fps": 10.16,
+      "sizeBytes": 32594,
+      "isLongCompilation": false,
+      "sourceFile": "Ui Sound Effects/Ui Click Digital 04.wav"
+    },
+    {
+      "id": "ui-sound-effects__ui-granular-button-select",
+      "name": "ui-granular-button-select",
+      "category": "ui-sound-effects",
+      "path": "ui-sound-effects/ui-granular-button-select.wav",
+      "durationSeconds": 0.1669,
+      "durationFrames60fps": 11,
+      "exactFrames60fps": 10.01,
+      "sizeBytes": 32114,
+      "isLongCompilation": false,
+      "sourceFile": "Ui Sound Effects/Ui Granular, Button, Select.wav"
+    },
+    {
+      "id": "whooshes__simple-whoosh",
+      "name": "simple-whoosh",
+      "category": "whooshes",
+      "path": "whooshes/simple-whoosh.wav",
+      "durationSeconds": 1.5307,
+      "durationFrames60fps": 92,
+      "exactFrames60fps": 91.84,
+      "sizeBytes": 293966,
+      "isLongCompilation": false,
+      "sourceFile": "Whooshes/Simple Whoosh.wav"
+    },
+    {
+      "id": "whooshes__whoosh-deep-short",
+      "name": "whoosh-deep-short",
+      "category": "whooshes",
+      "path": "whooshes/whoosh-deep-short.wav",
+      "durationSeconds": 2.3437,
+      "durationFrames60fps": 141,
+      "exactFrames60fps": 140.62,
+      "sizeBytes": 450074,
+      "isLongCompilation": false,
+      "sourceFile": "Whooshes/Whoosh Deep Short.wav"
+    }
+  ]
+}
